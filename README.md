@@ -1,45 +1,55 @@
-Wine Quality Prediction
+# 🍷 WINE QUALITY PREDICTION
 
-Overview
+## **PROJECT OVERVIEW**
+This project focuses on predicting **WINE QUALITY** using **MACHINE LEARNING AND DEEP LEARNING** techniques. It analyzes the chemical properties of wine to classify its quality into different categories.
 
-A Machine Learning and Deep Learning project that predicts wine quality based on its physicochemical properties.
+## **PROJECT OBJECTIVES**
+- Analyze wine characteristics and their impact on quality.
+- Apply **MACHINE LEARNING** algorithms for prediction.
+- Build **DEEP LEARNING** models to improve classification.
+- Compare model performance and evaluate prediction results.
 
-Dataset
+## **DATASET**
+The dataset contains chemical properties of wine, including:
+- Alcohol
+- pH
+- Sulphates
+- Citric Acid
+- Volatile Acidity
+- Fixed Acidity
+- Density
 
-The dataset contains chemical properties such as Alcohol, pH, Sulphates, Citric Acid, Volatile Acidity, Fixed Acidity, and Density.
+**TARGET VARIABLE:** Wine Quality.
 
-Project Workflow
+## **QUALITY CLASSIFICATION**
+Wine quality is divided into three categories:
+- **LOW:** Quality ≤ 4
+- **MEDIUM:** Quality 5–6
+- **HIGH:** Quality > 6
 
-* Data Loading and Exploration
-* Data Cleaning and Preprocessing
-* Exploratory Data Analysis (EDA)
-* Feature Preparation
-* Machine Learning Model Training
-* Deep Learning Model Training
-* Model Evaluation and Comparison
+## **PROJECT WORKFLOW**
+1. Data Loading and Exploration.
+2. Data Cleaning and Preprocessing.
+3. Exploratory Data Analysis (EDA).
+4. Data Visualization.
+5. Feature Selection.
+6. Model Training and Testing.
+7. Model Evaluation and Comparison.
 
-Quality Classification
+## **TECHNOLOGIES & LIBRARIES**
+- **Python**
+- **Google Colab**
+- **Pandas & NumPy**
+- **Matplotlib & Seaborn**
+- **Scikit-learn**
+- **TensorFlow / Keras**
 
-Wine quality is classified into three categories:
+## **MACHINE LEARNING & DEEP LEARNING**
+The project applies machine learning and deep learning techniques to identify patterns in wine characteristics and predict quality categories.
 
-* Low: Quality ≤ 4
-* Medium: Quality 5–6
-* High: Quality > 6
+## **PROJECT FILES**
+- **Code:** Contains the complete implementation.
+- **Dataset:** Contains the wine quality data used for training and testing.
 
-Technologies & Libraries
-
-* Python
-* Google Colab
-* Pandas and NumPy
-* Matplotlib and Seaborn
-* Scikit-learn
-* TensorFlow and Keras
-
-Project Files
-
-* Wine_Quality_Prediction.ipynb: Contains the project code and experiments.
-* Dataset.xlsx: Contains the dataset used for training and evaluation.
-
-Objective
-
-To apply Machine Learning and Deep Learning techniques to analyze wine characteristics and predict quality categories.
+## **CONCLUSION**
+This project demonstrates how **MACHINE LEARNING AND DEEP LEARNING** can be used to analyze chemical properties and predict wine quality, providing practical experience in data analysis, model development, and evaluation.
